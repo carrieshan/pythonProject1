@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="DataSourceManagerImpl" format="xml" multifile-model="true">
-    <data-source source="LOCAL" name="puwei@10.105.62.50" uuid="fda2b3e8-2ffa-4343-9ede-9dab90c7d986">
+    <data-source source="LOCAL" name="@10.105.62.50" uuid="fda2b3e8-2ffa-4343-9ede-9dab90c7d986">
       <driver-ref>mysql.8</driver-ref>
       <synchronize>true</synchronize>
       <jdbc-driver>com.mysql.cj.jdbc.Driver</jdbc-driver>
-      <jdbc-url>jdbc:mysql://10.105.62.50:3306/puwei?useSSL=false</jdbc-url>
+      <jdbc-url>jdbc:mysql://10.105.62.50:3306/?useSSL=false</jdbc-url>
       <working-dir>$ProjectFileDir$</working-dir>
     </data-source>
   </component>
